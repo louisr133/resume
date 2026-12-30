@@ -1,413 +1,210 @@
 <!doctype html>
-
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale = 1">
-
-  <title>LRoman Resume</title>
-
-  <link rel="stylesheet" href="source/index.css">
-  <script src="source/index.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Luis Roman is an artificial intelligence trainer specializing in mathematics, model evaluation, and training data development.">
+  <meta name="theme-color" content="#f4f8fb">
+  <title>Luis Roman | AI Trainer &amp; Mathematics Specialist</title>
+  <link rel="stylesheet" href="./source/index.css">
+  <script src="./source/index.js" defer></script>
 </head>
+<body id="top">
+  <span class="anchor-alias" id="home" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body id="body">
-  <button onclick="topFunction()" id="myBtn" title="Go to top">^</button>
-
-
-  <a name="home"></a>
-  <header>
-    <nav>
-      <!-- <a href="#home">Home</a> -->
-      <!-- <a href="https://louisr133.github.io/portfolio">Portfolio</a> -->
-      <!-- <a class="popup" onclick="myFunction()" href="#">Contact</a> -->
-
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="monogram" aria-hidden="true">LR</span>
+        Luis Roman
+      </a>
+      <nav aria-label="Résumé sections">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
-    <div id="intro" class="intro">
-      <div class="picContact">
-        <div class="subPic">
-          <h1>Luis Roman</h1>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-intro">
+        <span class="anchor-alias" id="intro" aria-hidden="true"></span>
+        <p class="eyebrow"><span></span> Résumé</p>
+        <h1 id="name">Luis Roman</h1>
+        <p class="role">AI Trainer &amp; Mathematics Specialist</p>
+        <p class="summary">I use mathematics to build training examples, evaluate AI responses, and explain where a model’s reasoning breaks down.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+          <button class="button button-secondary" type="button" data-print hidden>Print / save PDF</button>
         </div>
-        <div class="popuptext" id="myPopup">Email: Roman.MathDev@gmail.com</div>
+        <p class="print-contact">Roman.MathDev@gmail.com · linkedin.com/in/xromanlu</p>
       </div>
+      <aside class="focus" aria-labelledby="focus-title">
+        <h2 id="focus-title">Areas of focus</h2>
+        <ul role="list">
+          <li>
+            <strong>Model evaluation</strong>
+            <span>Accuracy, safety, and logical consistency</span>
+          </li>
+          <li>
+            <strong>Training data</strong>
+            <span>Prompt design, annotation, and feedback</span>
+          </li>
+          <li>
+            <strong>Applied mathematics</strong>
+            <span>Differential equations, linear algebra, and physics</span>
+          </li>
+        </ul>
+      </aside>
+    </section>
 
-    </div>
-    <div class="middle">
-      <div id="listen" class="listen">
-        <h2>OBJECTIVE</h2>
-        <p style="margin-bottom: 15px;">My primary goal is to find the right moment with the right company. As a
-          forward-thinking individual, I seek to progress the future through collaboration, knowledge, hard-work, and
-          production.
-        </p>
-
-        <h2>REFERENCES</h2>
-        <p>Available upon request.</p>
-
-        <h2>ADDRESS</h2>
-        <p>Available upon request.</p>
-
-        <h2>PHONE</h2>
-        <p>Available upon request.</p>
-
-
-        <!-- <a class="logo" href="https://github.com/louisr133"><img class="logo" src="images/githubLogo.png"/></a> -->
-      </div>
-      <div id="goodAt" class="goodAt">
-        <h2>SKILLS</h2>
-        <table>
-          <tr>
-            <td>Artificial Inteligence Training</td>
-            <td>AI Response Correction</td>
-          </tr>
-          <tr>
-            <td>Differential Equations</td>
-            <td>Calculus</td>
-          </tr>
-          <tr>
-            <td>Java</td>
-            <td>Linear Algebra</td>
-          </tr>
-            <td>JavaScript</td>
-            <td>HTML5</td>
-          </tr>
-          <tr>
-            <td>Word</td>
-            <td>Excel</td>
-          </tr>
-          <tr>
-            <td>Python</td>
-            <td>Communcation</td>
-          </tr>
-          <tr>
-            <td>Problem Solving</td>
-            <td>Technical Skills</td>
-          </tr>
-          <tr>
-            <td>Web Development</td>
-            <td>Mathematical Animation</td>
-          </tr>
-        </table>
-      </div>
-    </div>
-
-    <div id="work" class="work">
-
-      <h3 style="margin-top: 15px;">EXPERIENCE</h3>
-      <table id='table' class="jobs">
-        <tr>
-          <th>Dates</th>
-          <th>Company</th>
-          <th>Position</th>
-          <th>Learn More</th>
-        </tr>
-        <tr>
-          <td>Jan 2024 - Present</td>
-          <td>Outlier</td>
-          <td>Artificial Intelligence Trainer</td>
-          <td><a href="#/" id="OutlierDetails" class="linkDetails" onclick="blurry('Outlier')">Job Details</a></td>
-        </tr>
-        <tr>
-          <td>MAY 2022 - OCT 2023</td>
-          <td>JSET Automated Technologies</td>
-          <td>Software Technician / Programmer </td>
-          <td><a href="#/" id="JsetDetails" class="linkDetails" onclick="blurry('Jset')">Job Details</a></td>
-        </tr>
-        <tr>
-          <td>JULY 2018 - JULY 2020</td>
-          <td>Protect US</td>
-          <td>Web Developement Intern</td>
-          <td><a href="#/" id="ProtectUsDetails" class="linkDetails" onclick="blurry('ProtectUs')">Job Details</a>
-          </td>
-        </tr>
-        <tr>
-          <td>AUG 2017 – JUNE 2018</td>
-          <td>Tutor Doctor</td>
-          <td>Mathematics and Computer Science Tutor</td>
-          <td><a href="#/" id="TutorDoctorDetails" class="linkDetails" onclick="blurry('TutorDoctor')">Job Details</a>
-          </td>
-        </tr>
-      </table>
-
-      <div id="TutorDoctor" class="modal is-hidden">
-        <div class="title-close">
-          <h1>TUTOR DOCTOR</h1>
-          <span class="" id="close-button" onclick="closePopup('TutorDoctor');">&times;</span>
-        </div>
-
-        <div class="details" id="detailBreaker">
-          <h1>Job Details</h1>
-          <div class="breaker"></div>
-        </div>
-        <div class="details">
-          <p>Professional Experience:</p>
-          <ul>
-            <li>Adapted teaching methodologies to cater to diverse student needs, including private and online education
-              for students ranging from 5 to 18 years old. </li>
-            <li>Customized sessions to meet individual learning styles, addressing unique challenges and goals.</li>
-          </ul>
-          <p>Provided Exceptional Guidance and Delivered expert support across various mathematical subjects, including:
-          </p>
-          <ul>
-            <li>Precalculus: Functions, conic sections, polar coordinates, limits, etc.</li>
-            <li>Algebra 1 and 2: Linear equations, quadratics, polynomials, rational expressions, sequences, complex
-              numbers, etc.</li>
-            <li>Geometry: Points, congruence, triangles, quadrilaterals, circles, areas, etc.</li>
-            <li>Trigonometry: Ratios, identities, equations, Law of Sines/Cosines, graphs, applications, etc.</li>
-            <li>Calculus 1: Limits, derivatives, rules of differentiation, applications, related rates.</li>
-            <li>Calculus 2: Integration by parts, u-substitution, applications of integration, sequences, series.</li>
-            <li>Calculus 3: Multivariable calculus, partial derivatives, multiple integrals, vector calculus, parametric
-              surfaces, surface integrals, divergence, curl.</li>
-            <li>Linear Algebra: Vectors, matrices, determinants, eigenvalues, systems, transformations, etc.</li>
-            <li>Differential Equations: First/second-order, systems, applications, etc.</li>
-            <li>Discrete Mathematics: Set theory, propositional logic, number theory, graph theory, combinatorics,
-              relations, proofs, probability, etc.</li>
-          </ul>
-
-          <p>Optimized Learning Resources:</p>
-          <ul>
-            <li>
-              Recommended a curated selection of textbooks, both traditional and digital, matching students’ preferences
-              and learning profiles.
-            </li>
-            <li>
-              Leveraged diverse authors and resources to enhance comprehension, catering to different levels of
-              familiarity with mathematical concepts.
-            </li>
-          </ul>
-
-          <p>
-            Inclusive Education Training:
-          </p>
-          <ul>
-            <li>
-              Participated in specialized training sessions focused on effective communication and instruction for
-              students with diverse needs, including those with autism.
-            </li>
-            <li>
-              Developed the ability to adapt techniques to ensure an inclusive and supportive learning environment.
-            </li>
-        </div>
-
-      </div>
-
-      <div id="ProtectUs" class="modal is-hidden">
-        <div class="title-close">
-          <h1>Protect US</h1>
-          <span id="close-button" onclick="closePopup('ProtectUs');">&times;</span>
-        </div>
-
-        <div id="detailBreaker" class="details">
-          <h1>Job Details</h1>
-          <div class="breaker"></div>
-        </div>
-
-        <div class="details">
-          <p>Professional Experience:</p>
-          <ul>
-            <li>Developed browser extensions across multiple platforms (Chrome, Edge, and Firefox) to enhance user
-              experience and functionality.</li>
-            <li>Wrote content scripts in JavaScript (DOM), HTML, and CSS (SASS) to dynamically modify web documents
-              according to project requirements.</li>
-            <li>
-              Leveraged anonymous user data to create tailored advertising content, optimizing SEO strategies.
-            </li>
-            <li>
-              Managed and maintained a Firebase database (No-SQL) to store and retrieve essential data for web
-              applications.
-            </li>
-          </ul>
-          <p>Teamwork:</p>
-          <ul>
-            <li>
-              Collaborated closely with a small team to design, implement, and launch real-world web projects, gaining
-              practical experience in teamwork and project delivery.
-            </li>
-          </ul>
-          <p>Skills Used</p>
-          <ul>
-            <li>
-              Strong foundational knowledge of HTML, CSS, JavaScript, and UI Principles.
-            </li>
-            <li>
-              Demonstrated experience in crafting web applications using React, Redux, and Node.js, with a focus on
-              continuous skill enhancement.
-            </li>
-            <li>
-              Competent in areas such as state management with react and redux, data persistence, authentication, APIs,
-              testing, and foundational SQL.
-            </li>
-            <li>
-              Proficient in Python, Java, and well-versed in optomizing algorithms, data structures, graphs, and hash
-              tables.
-            </li>
-          </ul>
-
-          <p>
-            Inclusive Education Training:
-          </p>
-          <ul>
-            <li>
-              Participated in specialized training sessions focused on effective communication and instruction for
-              students with diverse needs, including those with autism.
-            </li>
-            <li>
-              Developed the ability to adapt techniques to ensure an inclusive and supportive learning environment.
-            </li>
-        </div>
-
-      </div>
-
-      <div id="Jset" class="modal is-hidden">
-        <div class="title-close">
-          <h1>JSET Automated Technologies</h1>
-          <span id="close-button" onclick="closePopup('Jset');">&times;</span>
-        </div>
-
-        <div id="detailBreaker" class="details">
-          <h1>Job Details</h1>
-          <div class="breaker"></div>
-        </div>
-
-        <div class="details">
-          <p>Building Automation Systems Expertise:</p>
-          <ul>
-            <li>Proficient in creating and managing building automation systems, including new station development,
-              system
-              architecture design, and effective tagging strategies. Experienced in troubleshooting electrical circuitry
-              and integrating various components, such as heat pumps, air handling units, dampers, sensors, and more, to
-              optimize system performance. </li>
-          </ul>
-          <p>Protocols Mastery:</p>
-          <ul>
-            <li>Skilled in Modbus and BACnet protocols, ensuring seamless communication and integration within building
-              control systems. Proficient in integrating devices through IP and IoT technologies, enabling comprehensive
-              connectivity and control.</li>
-          </ul>
-          <p>Data Management and Analysis:</p>
-          <ul>
-            <li>
-              Experienced in alarm monitoring, data analysis, and collecting histories, trends, and progress data for
-              informed decision-making and system optimization. Specialized in large-scale data centers and government
-              sector projects, ensuring efficient building automation solutions.
-            </li>
-          </ul>
-          <p>
-            User Access Control and Authentication:
-          </p>
-          <ul>
-            <li>
-              Proficient in configuring user profiles with varying visibility and permissions within building automation
-              systems. Utilizing authentication protocols like LDAP and DigestScheme, I create customized user access
-              schemes, ensuring appropriate resource access.
-            </li>
-          </ul>
-          <p>
-            Niagara Modules, Troubleshooting, and Documentation Analysis:
-          </p>
-          <ul>
-            <li>
-              Skilled in Java programming, troubleshooting Niagara module errors, and enhancing functionality by
-              extracting valuable insights from documentation and module source code.
-            </li>
-          </ul>
-          <p>
-            EC-gfx Programming Expertise:
-          </p>
-          <ul>
-            <li>
-              Proficient in EC-gfx programming since day one, showcasing a strong grasp of logic, code scope,
-              mathematical principles, and more.
-            </li>
-          </ul>
-          <p>
-            Achieved these skills within a year, highlighting my ability to adapt to new technologies and challenges
-            without prior field experience.
-          </p>
-        </div>
-
-      </div>
-      
-      <div id="Outlier" class="modal is-hidden">
-        <div class="title-close">
-          <h1>Outlier</h1>
-          <span id="close-button" onclick="closePopup('Outlier');">&times;</span>
-        </div>
-
-        <div id="detailBreaker" class="details">
-          <h1>Job Details</h1>
-          <div class="breaker"></div>
-        </div>
-
-        <div class="details">
-          <p>Prompting:</p>
-          <ul>
-            <li>Using predetermined concepts to prompt a response from the AI model. Concepts include:</li>
-          </ul>
-          <div id="conceptsTable" class="concepts">
-            <div class="conceptsRows">
-              <div class="conceptsData">
-                <div class="conceptsInfo">Electrostatic Forces</div>
-                <div class="conceptsInfo">Electric Potentials</div>
-                <div class="conceptsInfo">Quantum Mechanics</div>
-                <div class="conceptsInfo">Relativity</div>
-                <div class="conceptsInfo">Thermodynamics</div>
-                <div class="conceptsInfo">Gravitational Forces</div>
-                <div class="conceptsInfo">Electric Feilds</div>
-                <div class="conceptsInfo">Energy Conservation</div>
+    <div class="resume-grid">
+      <section id="experience" aria-labelledby="experience-title">
+        <span class="anchor-alias" id="work" aria-hidden="true"></span>
+        <h2 class="section-title" id="experience-title">Experience</h2>
+        <div class="timeline">
+          <article class="job">
+            <header class="job-header">
+              <div>
+                <h3>Artificial Intelligence Trainer, Mathematics</h3>
+                <p>Outlier AI <span aria-hidden="true">·</span> Remote (U.S.)</p>
               </div>
-              <div class="conceptsData">
-                <div class="conceptsInfo">Differential Equations</div>
-                <div class="conceptsInfo">Sets</div>
-                <div class="conceptsInfo">Predicate Logic</div>
-                <div class="conceptsInfo">Trigonometry</div>
-                <div class="conceptsInfo">Integration Techniques</div>
-                <div class="conceptsInfo">Linear Algebra</div>
-                <div class="conceptsInfo">Proofs</div>
-                <div class="conceptsInfo">Fourier Transforms</div>        
+              <p class="dates"><time datetime="2024-01">Jan 2024</time> – Present</p>
+            </header>
+            <ul>
+              <li>Design prompts and training examples using differential equations, linear algebra, Fourier transforms, and physics.</li>
+              <li>Evaluate responses for accuracy, formatting, safety, truthfulness, and logical consistency. Identify hallucinations and correct them with precise revisions.</li>
+              <li>Test for recurring model weaknesses, document findings in written rationales, and retest corrections.</li>
+            </ul>
+            <details class="job-details">
+              <summary>Example topics</summary>
+              <p>Electrostatics, electric potential, energy conservation, gravitation, relativity, quantum mechanics, set theory, predicate logic, integration techniques, and proofs.</p>
+            </details>
+          </article>
+
+          <article class="job">
+            <header class="job-header">
+              <div>
+                <h3>Mathematics Tutor</h3>
+                <p>Tutor Doctor <span aria-hidden="true">·</span> Columbus, OH &amp; Woodbridge, VA</p>
               </div>
+              <p class="dates"><time datetime="2017-08">Aug 2017</time> – Present</p>
+            </header>
+            <ul>
+              <li>Taught students ages 5–18 across algebra, geometry, trigonometry, calculus I–III, linear algebra, differential equations, and discrete mathematics.</li>
+              <li>Adapted instruction to individual learning needs, recommended study resources, and wrote progress reports.</li>
+            </ul>
+            <details class="job-details">
+              <summary>Teaching scope</summary>
+              <p>Provided private and online tutoring, including multivariable calculus, linear systems, discrete structures, and proofs. Received specialized training for working with autistic learners and adapted resources to each student’s learning needs.</p>
+            </details>
+          </article>
+
+          <article class="job">
+            <header class="job-header">
+              <div>
+                <h3>Service Technician / Lead Programmer</h3>
+                <p>JSET Automated Technologies LLC <span aria-hidden="true">·</span> Columbus, OH</p>
+              </div>
+              <p class="dates"><time datetime="2022-05">May 2022</time> – <time datetime="2023-10">Oct 2023</time></p>
+            </header>
+            <ul>
+              <li>Developed and troubleshot building automation systems using BACnet, Modbus, Java, and EC-gfx.</li>
+              <li>Collected and analyzed trend data, documented system behavior, and configured user access and authentication.</li>
+            </ul>
+            <details class="job-details">
+              <summary>Systems and tools</summary>
+              <p>Built Niagara stations and troubleshot modules, field devices, and equipment including heat pumps, air handlers, dampers, and sensors. Monitored alarms and trends for data center and government projects.</p>
+            </details>
+          </article>
+
+          <article class="job">
+            <header class="job-header">
+              <div>
+                <h3>Web Development Intern</h3>
+                <p>Protect US <span aria-hidden="true">·</span> Harrisonburg, VA</p>
+              </div>
+              <p class="dates"><time datetime="2018-07">Jul 2018</time> – <time datetime="2020-07">Jul 2020</time></p>
+            </header>
+            <ul>
+              <li>Built cross-platform browser extensions and web applications with React, Redux, Node.js, JavaScript, and Firebase.</li>
+              <li>Collaborated on authentication, state management, and API integrations.</li>
+            </ul>
+            <details class="job-details">
+              <summary>Implementation details</summary>
+              <p>Wrote JavaScript content scripts and HTML and Sass for Chrome, Edge, and Firefox extensions. Maintained Firebase data storage and worked with a small team to ship web projects.</p>
+            </details>
+          </article>
+        </div>
+      </section>
+
+      <div class="resume-side">
+        <section id="skills" aria-labelledby="skills-title">
+          <span class="anchor-alias" id="goodAt" aria-hidden="true"></span>
+          <h2 class="section-title" id="skills-title">Skills</h2>
+          <dl class="skill-list">
+            <div>
+              <dt>AI training &amp; evaluation</dt>
+              <dd>Prompt engineering, training data creation, data annotation, response validation, hallucination correction, written feedback</dd>
             </div>
-          </div>
+            <div>
+              <dt>Mathematics &amp; physics</dt>
+              <dd>Calculus, proofs, discrete mathematics, linear algebra, differential equations, Fourier transforms, quantum mechanics, thermodynamics</dd>
+            </div>
+            <div>
+              <dt>Software &amp; systems</dt>
+              <dd>Python, Java, JavaScript, React, Redux, Node.js, Firebase, HTML, CSS, SQL and NoSQL, debugging and testing</dd>
+            </div>
+          </dl>
+        </section>
 
-          <p>Reponse Validation:</p>
-          <ul>
-            <li>Responsible for validating AI responses are valid and formatted correctly.</li>
-            <li>Tasked with correcting hallucinations.</li>
-            <li>Retesting correction made to AI model.</li>
+        <section id="education" aria-labelledby="education-title">
+          <span class="anchor-alias" id="Education" aria-hidden="true"></span>
+          <h2 class="section-title" id="education-title">Education</h2>
+          <ul class="credentials" role="list">
+            <li>
+              <strong>B.S. in Mathematics</strong>
+              <span>The Ohio State University</span>
+            </li>
+            <li>
+              <strong>A.S. in Computer Science</strong>
+              <span>Columbus State Community College</span>
+              <span><time datetime="2023">2023</time>–<time datetime="2024">2024</time> · GPA 4.0</span>
+            </li>
           </ul>
-          <p>Research:</p>
-          <ul>
-            <li>Responsbile for expanding knowledge set to be able to tackle more complex problems.</li>
+        </section>
+
+        <section aria-labelledby="certifications-title">
+          <span class="anchor-alias" id="Awards" aria-hidden="true"></span>
+          <h2 class="section-title" id="certifications-title">Certifications &amp; honors</h2>
+          <ul class="certifications">
+            <li>Niagara 4 Technical Certification</li>
+            <li>Full Stack Web Development Certification</li>
+            <li>OSHA 10</li>
+            <li>Phi Theta Kappa Honor Society</li>
           </ul>
-        </div>
+        </section>
       </div>
-
-
-
-    <div id="Education" class="Education">
-      <h2>EDUCATION</h2>
-      <div class="breaker"></div>
-      <p>Earned: Associate’s Degree in Computer Science, Associate’s Degree in Mathematics </p>
-      <p>Expected: B.S in Computer Science, B.S in Mathematics</p>
     </div>
 
-    <div id="Awards" class="Awards">
-      <h2>CERIFICATIONS AND AWARDS</h2>
-      <div class="breaker"></div>
-      <p>Niagara 4 Technical Certification</p>
-      <p>Full Stack Web Development Certification</p>
-      <p>Phi Theta Kappa Honors Society</p>
-    </div>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+        <a class="email" href="mailto:Roman.MathDev@gmail.com">Roman.MathDev@gmail.com</a>
+      </div>
+      <ul class="profile-links" role="list">
+        <li><a class="button button-secondary" href="https://www.linkedin.com/in/xromanlu/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a class="button button-secondary" href="https://github.com/louisr133">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
 
-  </div>
-
-  <footer>
-    <p>Copyright &copy; Luis Roman 2019-2023</p>
+  <footer class="wrap footer">
+    <p>Luis Roman</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
-
-
-
 </body>
-
 </html>
